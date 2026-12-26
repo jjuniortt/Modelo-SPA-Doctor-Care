@@ -1,15 +1,28 @@
-# Ola! Criado um modelo de SPA para área de saúde. 🙃
+# Olá! Modelo de SPA para área de saúde. 🙃
 
-<strong>Projeto Explorer:</strong> Modelo de SPA para área de saúde.
+<strong>Tecnologias Utilizadas:</strong> HTML, CSS e JavaScript (layout a partir do Figma).
 
-O principal objetivo desse trabalho é montar projeto simples, porém contendo as principais habilidades para quem está utilizando HTM, CSS e JavaScript.
+<strong>Projeto Explorer:</strong> modelo de SPA (página única) para área de saúde — DoctorCare — reunindo as principais habilidades de quem está utilizando HTML, CSS e JavaScript.
 
-Para a conclusão da aratona, criamos um Criamos um modelo de SPA para área de saúde a partir das três tecnologias que fazem parte da base de qualquer aplicação web - <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong> e <strong>GitHub</strong>.
+Habilidades e tecnologias necessárias para montar a aplicação e disponibilizar no GitHub: </br>
 
-Veja abaixo as habilidades necessárias para montar essa aplicação e disponibilizar no GitHub: </br>
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,figma,git,github)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,git,figma)](https://skillicons.dev)
+## Como abrir
 
-<p align="left">
-  <a href="https://www.buymeacoffee.com/kakacordovil" target="_blank"><img src="https://user-images.githubusercontent.com/25811685/177081101-36847f26-eb9f-4b5b-9b9c-02fb97e1df0f.png" alt="Buy Me A Coffee" height="500px" width="300px" ></a>
-</p>
+Clone o repositório e abra o `index.html` no navegador — não precisa instalar nada:
+
+```bash
+git clone https://github.com/jjuniortt/Modelo-SPA-Doctor-Care.git
+```
+
+## Estrutura
+
+- `index.html` — página única da DoctorCare
+- `style.css` — estilos
+- `main.js` — interações (menu, rolagem e animações)
+- `assets/` — imagens e ícones
+
+---
+
+Feito por [Jonas Tófoli](https://github.com/jjuniortt) 🙃
